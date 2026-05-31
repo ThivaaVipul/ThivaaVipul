@@ -1,69 +1,144 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,1a6b5c,2a9d8f,e9c46a&height=160&section=header&text=Thivakaran%20VipulananthaAdigal&fontSize=28&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer%20%7C%20Mobile%20%C2%B7%20Web%20%C2%B7%20AI&descAlignY=60&descSize=14" />
+# Thivakaran VipulananthaAdigal
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/thivakaran-vipulananthaadigal)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/ThivaaVipul-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ThivaaVipul)
-&nbsp;
-[![Location](https://img.shields.io/badge/Sri%20Lanka-2a9d8f?style=flat-square&logoColor=white)](https://github.com/ThivaaVipul)
+### Software Engineer | Mobile & Full-Stack Developer
+
+I build reliable mobile applications and full-stack web platforms, focusing on clean architecture, responsive user interfaces, and smart, high-performance on-device processing.
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-ThivaaVipul-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThivaaVipul)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thivakaran-vipulananthaadigal)
 
 </div>
 
 ---
 
-### About
+## ⚡ Core Engineering Focus
 
-Software Engineer with hands-on experience across mobile, web, and AI-integrated applications. Adaptive across stacks — comfortable moving between Flutter, MERN, and backend systems as the project demands. I focus on shipping things that work in the real world.
-
-- 🎓 BSc ICT — University of Vavuniya (2026)
-- 💼 Software Engineer Intern @ **Bohar Solutions** — built and shipped NEXA ERP to Google Play; first Bluetooth hardware integration in company's mobile product
-- 🔭 Currently building `smart_fatigue_monitor` — Flutter + ML + IoT
+*   **Reliable Mobile Apps:** Building smooth, high-performing mobile applications using Flutter to keep screens responsive and data running predictably.
+*   **Smart Data & Caching:** Designing systems with robust local storage and on-device processing to ensure instant load times, seamless cloud syncing, and optimal performance.
+*   **Fluid Interfaces:** Creating beautiful, interactive designs with smooth motion, custom animations, and clean layouts.
 
 ---
 
-### Projects
+## 🛠️ Technical Ecosystem
 
-| Project | Stack | What it does |
-|---|---|---|
-| [**Harvest Guardian**](https://github.com/ThivaaVipul/Harvest_Guardian) | Flutter · TFLite · Firebase | Crop disease detection via on-device ML, farmer Q&A community, and direct-to-buyer marketplace |
-| [**PulsePages**](https://github.com/ThivaaVipul/PulsePages) | Flutter · Gemini AI · Firebase | AI-powered journaling with location and image tagging |
-| [**LostLink**](https://github.com/ThivaaVipul/LostLink) | React · Node.js · MongoDB | University lost & found platform |
-| [**CivicSpark**](https://github.com/ThivaaVipul/CivicSpark) | React · Node.js | Community issue reporting with geo-tracking |
+*   **Mobile Frameworks:** Flutter · Dart · State Management (Riverpod / BLoC) · Android SDK
+*   **Web & Backend:** React · Node.js · Express · Laravel · PHP · JavaScript
+*   **Databases & Storage:** Hive CE · MongoDB · MySQL · Firebase Suite
+*   **Developer Tools:** Git · Docker · Linux · Figma
 
 ---
 
-### Stack
+## 🚀 Public Portfolio
 
-**Mobile** &nbsp;
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+### 📱 Mobile Applications & Architecture
 
-**Web** &nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <h3><a href="https://github.com/ThivaaVipul/Zero" target="_blank">💎 Zero ↗</a></h3>
+      <p>A beautiful and peaceful fasting app designed with a clean, all-black look to help you track your fasts, water habits, weight, and daily mental well-being.</p>
+      <b>Stack:</b> Flutter · Dart · Riverpod · Hive CE · GoRouter · FL Chart · Flutter Animate <br/>
+      <b>How it works:</b> The app organizes code by individual features and uses Riverpod to keep screen updates quick and smooth. To guarantee complete privacy and instant loading without lag, everything is saved directly on your phone using Hive CE. It includes custom progress rings, micro-animations, and simple charts to track your fasting habits and weight over time.
+    </td>
+  </tr>
+</table>
 
-**AI / ML** &nbsp;
-![TFLite](https://img.shields.io/badge/TFLite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini%20AI-4285F4?style=flat-square&logo=google&logoColor=white)
+<br/>
 
-**Data & Tools** &nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <h3><a href="https://github.com/ThivaaVipul/Harvest_Guardian" target="_blank">🌿 Harvest Guardian ↗</a></h3>
+      <p>A mobile toolkit built to help farmers scan for crop diseases, view weather updates, ask questions in a community forum, and buy or sell goods directly in a marketplace.</p>
+      <b>Stack:</b> Flutter · Dart · TensorFlow Lite · Firebase Suite <br/>
+      <b>How it works:</b> The app uses built-in smart AI models to detect plant diseases directly on your phone without needing an internet connection. It is designed to save information locally, ensuring the app stays lightweight and runs smoothly even on older or cheaper devices.
+      <br/>🏆 <i>Awarded 2nd Place at University Exhibition.</i>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <h3><a href="https://github.com/ThivaaVipul/PulsePages" target="_blank">📖 PulsePages ↗</a></h3>
+      <p>An AI-powered diary app that turns quick, minimal daily updates into detailed, beautifully written journal entries.</p>
+      <b>Stack:</b> Flutter · Dart · Google Gemini AI · OpenRouter · Firebase <br/>
+      <b>How it works:</b> You only need to provide minimal details - a short description of an event, an optional picture, and optional location info. The AI uses these quick pieces to build a complete story for that moment. Then, at the end of the day, the app automatically combines all your small event descriptions into a single, summarized daily journal.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### 🌐 Full-Stack Web Systems
+
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <h3><a href="https://github.com/ThivaaVipul/LostLink" target="_blank">🔍 LostLink ↗</a></h3>
+      <p>A campus website built to help students and staff report lost items and search for things they have misplaced.</p>
+      <b>Stack:</b> React · Node.js · Express · MongoDB <br/>
+      <b>How it works:</b> To keep the platform secure, only students and staff who have an account can create a new post or browse through the list of items. However, if a user shares a link to a specific post, anyone can view that single item without an account, making it easy to spread the word on social media.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <h3><a href="https://github.com/ThivaaVipul/CivicSpark" target="_blank">🗺️ CivicSpark ↗</a></h3>
+      <p>A map-based platform that allows local communities to report, track, and monitor public infrastructure problems like broken roads, utility leaks, or faulty streetlights.</p>
+      <b>Stack:</b> Next.js · Node.js · Express · Leaflet Mapping API <br/>
+      <b>How it works:</b> Users can report a civic issue by dropping a pin directly onto a live interactive map. The backend automatically groups nearby reports together and ranks them based on their location, community upvotes, and safety urgency, helping local authorities quickly see which problems need fixing first.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧪 Academic Research & Internal Engineering
+
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <h3>🎓 Smart Digital Fatigue Monitoring and Intervention System</h3>
+      <p>A smart system designed to protect heavy screen users from eye strain and mental tiredness caused by bad room setups and working too long without a break.</p>
+      <b>Stack:</b> Flutter · Dart · ESP32 Microcontroller · Machine Learning · Flask · Railway <br/>
+      <b>How it works:</b> A background mobile app tracks your phone habits (like total screen time and how fast you switch apps) while a small sensor device on your desk checks the room's temperature and brightness. A smart cloud model combines this data to judge if your tiredness is Low, Medium, or High with 95.10% accuracy, instantly sending a notification to tell you when to take a break or turn on a light.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <h3>💼 NEXA ERP Ecosystem</h3>
+      <p>A comprehensive enterprise resource planning (ERP) platform built to streamline and automate business operations across desktop and mobile environments.</p>
+      <ul>
+        <li><b>Backend & API v2:</b> Built a custom API v2 directly within the company's main Laravel and PHP application to power the ecosystem.</li>
+        <li><b>Desktop Application:</b> Architected and developed a new Flutter Desktop client from scratch to expand the system's platform capabilities.</li>
+        <li><b>Mobile UI & Integration:</b> Upgraded the user interface of the companion Flutter Mobile app and implemented hardware-level wireless printing features.</li>
+        <li><b>Release Engineering:</b> Managed deployment on the Google Play Store, handling everything from closed beta testing tracks to final production rollouts.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 <div align="center">
 
-[![Let's Connect](https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thivakaran-vipulananthaadigal)
+### 🏗️ Let's build something scalable.
+*Open to software engineering roles where I can deliver high-performance mobile apps, robust full-stack systems, and connected, intelligent features.*
 
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,e9c46a,2a9d8f,1a6b5c&height=100&section=footer" />
 </div>
