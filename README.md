@@ -1,144 +1,82 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="728" alt="Thivakaran VipulananthaAdigal, Software Engineer, Sri Lanka, beside the icons of the apps listed below: NEXA ERP, NEXA ERP for Windows, Leads CRM, Beeon, NEXA Print, NEXA Cheque Pro, Zen Mode, Lanka Radar, Kiyo, Hopin and Gotit.">
+</picture>
+</p>
 
-# Thivakaran VipulananthaAdigal
+Building the NEXA apps at Bohar Solutions, and my own as [ShipKnot](https://shipknot.github.io).
 
-### Software Engineer | Mobile & Full-Stack Developer
+## Work
 
-I build reliable mobile applications and full-stack web platforms, focusing on clean architecture, responsive user interfaces, and smart, high-performance on-device processing.
+<p>
+<a href="https://play.google.com/store/apps/details?id=lk.bohar.NEXA_ERP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nexa-erp-dark.svg"><img src="assets/cards/nexa-erp-light.svg" width="368" alt="NEXA ERP: sales, stock and receipts for any shop. Flutter, Riverpod, Hive. Live on Google Play as NEXA - Retail POS."></picture></a>
+<a href="https://apps.microsoft.com/detail/9NGZMGKBR32D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nexa-erp-windows-dark.svg"><img src="assets/cards/nexa-erp-windows-light.svg" width="368" alt="NEXA ERP for Windows: point of sale and label printing on Windows. Flutter Windows, Win32 C++. Live on the Microsoft Store."></picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.nexa.salescrm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/leads-crm-dark.svg"><img src="assets/cards/leads-crm-light.svg" width="368" alt="Leads CRM: calls, leads and follow-ups for sales teams. Flutter, Kotlin, Firebase. Live on Google Play."></picture></a>
+<a href="https://play.google.com/store/apps/details?id=org.beeon.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/beeon-dark.svg"><img src="assets/cards/beeon-light.svg" width="368" alt="Beeon: past exam papers for Grades 6 to 13. React Native, Expo, TypeScript. Live on Google Play."></picture></a>
+<a href="https://play.google.com/store/apps/details?id=lk.bohar.nexaprint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nexa-print-dark.svg"><img src="assets/cards/nexa-print-light.svg" width="368" alt="NEXA Print: print from any Android app to a receipt printer. Kotlin, Jetpack Compose. Live on Google Play."></picture></a>
+<a href="https://apps.microsoft.com/detail/9P8GJR69HK61"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nexa-cheque-pro-dark.svg"><img src="assets/cards/nexa-cheque-pro-light.svg" width="368" alt="NEXA Cheque Pro: print cheques on any office printer. Flutter Windows, Win32 printing. Live on the Microsoft Store."></picture></a>
+</p>
 
-<br/>
+Plus the mobile API behind them, in Laravel.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ThivaaVipul-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThivaaVipul)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thivakaran-vipulananthaadigal)
+## My own apps
 
-</div>
+<p>
+<a href="https://play.google.com/store/apps/details?id=app.zenmode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/zen-mode-dark.svg"><img src="assets/cards/zen-mode-light.svg" width="740" alt="Zen Mode: your phone goes quiet at the places you choose. Flutter, Kotlin. Live on Google Play."></picture></a>
+<a href="https://github.com/shipknot/lanka-radar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lanka-radar-dark.svg"><img src="assets/cards/lanka-radar-light.svg" width="368" alt="Lanka Radar: official Sri Lankan updates, as they change. Flutter, Python, GitHub Actions. Play launch in progress; repository on GitHub."></picture></a>
+<a href="https://github.com/ThivaaVipul/kiyo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kiyo-dark.svg"><img src="assets/cards/kiyo-light.svg" width="368" alt="Kiyo: speak everyday Sinhala, taught in Tamil. Flutter and Python. Repository on GitHub."></picture></a>
+<a href="https://github.com/ThivaaVipul/hopin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hopin-dark.svg"><img src="assets/cards/hopin-light.svg" width="368" alt="Hopin: tells you when your bus stop is next. Flutter, Kotlin, Firebase. Repository on GitHub."></picture></a>
+<a href="https://github.com/ThivaaVipul/gotit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/gotit-dark.svg"><img src="assets/cards/gotit-light.svg" width="368" alt="Gotit: copy on your phone, paste on your PC. Flutter, Kotlin, Win32 C++. Repository on GitHub."></picture></a>
+</p>
 
----
+## How they work
 
-## ⚡ Core Engineering Focus
+<details>
+<summary>One line per app</summary>
+<br>
 
-*   **Reliable Mobile Apps:** Building smooth, high-performing mobile applications using Flutter to keep screens responsive and data running predictably.
-*   **Smart Data & Caching:** Designing systems with robust local storage and on-device processing to ensure instant load times, seamless cloud syncing, and optimal performance.
-*   **Fluid Interfaces:** Creating beautiful, interactive designs with smooth motion, custom animations, and clean layouts.
+- **NEXA ERP** - prints receipts and kitchen tickets over Bluetooth, Wi-Fi or USB
+- **NEXA ERP for Windows** - turns a PC into a shop counter, with barcode scanning and label design
+- **Leads CRM** - logs every sales call and syncs it to the server for analytics
+- **Beeon** - papers open in a built-in reader, and new ones arrive without an app update
+- **NEXA Print** - prints web invoices at real receipt width, not a shrunken A4 page
+- **NEXA Cheque Pro** - writes the amount in words and lines it up on each bank's cheque
+- **Zen Mode** - notices arrival by location and Wi-Fi, then sets Silent, Vibrate or Do Not Disturb
+- **Lanka Radar** - checks official sites every hour and shows only what changed
+- **Kiyo** - brings back the phrases you find hard and listens as you say them
+- **Hopin** - spots a bus ride from your phone's motion and alerts you before your stop
+- **Gotit** - sends what you copy, text, images or files, between phone and PC over Wi-Fi
 
----
+</details>
 
-## 🛠️ Technical Ecosystem
+## Stack
 
-*   **Mobile Frameworks:** Flutter · Dart · State Management (Riverpod / BLoC) · Android SDK
-*   **Web & Backend:** React · Node.js · Express · Laravel · PHP · JavaScript
-*   **Databases & Storage:** Hive CE · MongoDB · MySQL · Firebase Suite
-*   **Developer Tools:** Git · Docker · Linux · Figma
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-apps-dark.svg"><img src="assets/cards/stack-apps-light.svg" width="368" alt="Apps: Flutter, Dart, Riverpod, Bloc, SQLite, React Native, Expo, TypeScript."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-native-dark.svg"><img src="assets/cards/stack-native-light.svg" width="368" alt="Native: Kotlin, Jetpack Compose, Android services, Win32 C++, FFI."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-backend-dark.svg"><img src="assets/cards/stack-backend-light.svg" width="368" alt="Backend: Laravel, PHP, REST APIs, Pest, Firebase, FCM push."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-delivery-dark.svg"><img src="assets/cards/stack-delivery-light.svg" width="368" alt="Delivery: GitHub Actions, Google Play, Microsoft Store, MSIX, Python."></picture>
+</p>
 
----
+## Earlier
 
-## 🚀 Public Portfolio
+Student projects and research.
 
-### 📱 Mobile Applications & Architecture
+<p>
+<a href="https://github.com/ThivaaVipul/Zero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/zero-dark.svg"><img src="assets/cards/zero-light.svg" width="244" alt="Zero: fasting tracker. Flutter, Riverpod, Hive."></picture></a>
+<a href="https://github.com/ThivaaVipul/Harvest_Guardian"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/harvest-guardian-dark.svg"><img src="assets/cards/harvest-guardian-light.svg" width="244" alt="Harvest Guardian: crop disease check on the phone. TensorFlow Lite, Firebase. 2nd place at a university exhibition."></picture></a>
+<a href="https://github.com/ThivaaVipul/PulsePages"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pulsepages-dark.svg"><img src="assets/cards/pulsepages-light.svg" width="244" alt="PulsePages: AI journal. Gemini, Firebase."></picture></a>
+<a href="https://github.com/ThivaaVipul/LostLink"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lostlink-dark.svg"><img src="assets/cards/lostlink-light.svg" width="244" alt="LostLink: campus lost and found. React, Node, MongoDB."></picture></a>
+<a href="https://github.com/ThivaaVipul/CivicSpark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/civicspark-dark.svg"><img src="assets/cards/civicspark-light.svg" width="244" alt="CivicSpark: map-based civic issue reports. Next.js, Leaflet."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fatigue-monitor-dark.svg"><img src="assets/cards/fatigue-monitor-light.svg" width="244" alt="Digital fatigue monitor, a research project: Flutter app with ESP32 sensors and machine learning, 95.10% accuracy."></picture>
+</p>
 
-<table width="100%">
-  <tr>
-    <td style="padding: 16px;">
-      <h3><a href="https://github.com/ThivaaVipul/Zero" target="_blank">💎 Zero ↗</a></h3>
-      <p>A beautiful and peaceful fasting app designed with a clean, all-black look to help you track your fasts, water habits, weight, and daily mental well-being.</p>
-      <b>Stack:</b> Flutter · Dart · Riverpod · Hive CE · GoRouter · FL Chart · Flutter Animate <br/>
-      <b>How it works:</b> The app organizes code by individual features and uses Riverpod to keep screen updates quick and smooth. To guarantee complete privacy and instant loading without lag, everything is saved directly on your phone using Hive CE. It includes custom progress rings, micro-animations, and simple charts to track your fasting habits and weight over time.
-    </td>
-  </tr>
-</table>
+## Say hello
 
-<br/>
+Open to part-time projects, freelance work and open-source contributions.
 
-<table width="100%">
-  <tr>
-    <td style="padding: 16px;">
-      <h3><a href="https://github.com/ThivaaVipul/Harvest_Guardian" target="_blank">🌿 Harvest Guardian ↗</a></h3>
-      <p>A mobile toolkit built to help farmers scan for crop diseases, view weather updates, ask questions in a community forum, and buy or sell goods directly in a marketplace.</p>
-      <b>Stack:</b> Flutter · Dart · TensorFlow Lite · Firebase Suite <br/>
-      <b>How it works:</b> The app uses built-in smart AI models to detect plant diseases directly on your phone without needing an internet connection. It is designed to save information locally, ensuring the app stays lightweight and runs smoothly even on older or cheaper devices.
-      <br/>🏆 <i>Awarded 2nd Place at University Exhibition.</i>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<table width="100%">
-  <tr>
-    <td style="padding: 16px;">
-      <h3><a href="https://github.com/ThivaaVipul/PulsePages" target="_blank">📖 PulsePages ↗</a></h3>
-      <p>An AI-powered diary app that turns quick, minimal daily updates into detailed, beautifully written journal entries.</p>
-      <b>Stack:</b> Flutter · Dart · Google Gemini AI · OpenRouter · Firebase <br/>
-      <b>How it works:</b> You only need to provide minimal details - a short description of an event, an optional picture, and optional location info. The AI uses these quick pieces to build a complete story for that moment. Then, at the end of the day, the app automatically combines all your small event descriptions into a single, summarized daily journal.
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-### 🌐 Full-Stack Web Systems
-
-<table width="100%">
-  <tr>
-    <td style="padding: 16px;">
-      <h3><a href="https://github.com/ThivaaVipul/LostLink" target="_blank">🔍 LostLink ↗</a></h3>
-      <p>A campus website built to help students and staff report lost items and search for things they have misplaced.</p>
-      <b>Stack:</b> React · Node.js · Express · MongoDB <br/>
-      <b>How it works:</b> To keep the platform secure, only students and staff who have an account can create a new post or browse through the list of items. However, if a user shares a link to a specific post, anyone can view that single item without an account, making it easy to spread the word on social media.
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<table width="100%">
-  <tr>
-    <td style="padding: 16px;">
-      <h3><a href="https://github.com/ThivaaVipul/CivicSpark" target="_blank">🗺️ CivicSpark ↗</a></h3>
-      <p>A map-based platform that allows local communities to report, track, and monitor public infrastructure problems like broken roads, utility leaks, or faulty streetlights.</p>
-      <b>Stack:</b> Next.js · Node.js · Express · Leaflet Mapping API <br/>
-      <b>How it works:</b> Users can report a civic issue by dropping a pin directly onto a live interactive map. The backend automatically groups nearby reports together and ranks them based on their location, community upvotes, and safety urgency, helping local authorities quickly see which problems need fixing first.
-    </td>
-  </tr>
-</table>
-
----
-
-## 🧪 Academic Research & Internal Engineering
-
-<table width="100%">
-  <tr>
-    <td style="padding: 16px;">
-      <h3>🎓 Smart Digital Fatigue Monitoring and Intervention System</h3>
-      <p>A smart system designed to protect heavy screen users from eye strain and mental tiredness caused by bad room setups and working too long without a break.</p>
-      <b>Stack:</b> Flutter · Dart · ESP32 Microcontroller · Machine Learning · Flask · Railway <br/>
-      <b>How it works:</b> A background mobile app tracks your phone habits (like total screen time and how fast you switch apps) while a small sensor device on your desk checks the room's temperature and brightness. A smart cloud model combines this data to judge if your tiredness is Low, Medium, or High with 95.10% accuracy, instantly sending a notification to tell you when to take a break or turn on a light.
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<table width="100%">
-  <tr>
-    <td style="padding: 16px;">
-      <h3>💼 NEXA ERP Ecosystem</h3>
-      <p>A comprehensive enterprise resource planning (ERP) platform built to streamline and automate business operations across desktop and mobile environments.</p>
-      <ul>
-        <li><b>Backend & API v2:</b> Built a custom API v2 directly within the company's main Laravel and PHP application to power the ecosystem.</li>
-        <li><b>Desktop Application:</b> Architected and developed a new Flutter Desktop client from scratch to expand the system's platform capabilities.</li>
-        <li><b>Mobile UI & Integration:</b> Upgraded the user interface of the companion Flutter Mobile app and implemented hardware-level wireless printing features.</li>
-        <li><b>Release Engineering:</b> Managed deployment on the Google Play Store, handling everything from closed beta testing tracks to final production rollouts.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-<div align="center">
-
-### 🏗️ Let's build something scalable.
-*Open to software engineering roles where I can deliver high-performance mobile apps, robust full-stack systems, and connected, intelligent features.*
-
-</div>
+<p>
+<a href="https://linkedin.com/in/thivakaran-vipulananthaadigal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><img src="assets/buttons/linkedin-light.svg" width="136" alt="LinkedIn"></picture></a>
+<a href="https://shipknot.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/shipknot-dark.svg"><img src="assets/buttons/shipknot-light.svg" width="140" alt="ShipKnot"></picture></a>
+</p>
